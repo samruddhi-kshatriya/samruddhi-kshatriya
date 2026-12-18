@@ -49,11 +49,11 @@ A web application designed to track income and expenses, monitor budgets, and pr
 
 **Technologies:** HTML, CSS, JavaScript, AWS S3, Lambda, API Gateway, DynamoDB.
 
-### 02. CareerBridge
+### 02. CareerPilot AI
 
-A collaborative platform focused on verified career opportunities, alumni mentorship, referrals, and campus recruitment.
+An AI-powered career guidance platform designed to help users explore career opportunities and make informed career decisions.
 
-**Focus:** Opportunity verification, mentorship, and recruitment management.
+**Focus:** AI-powered career guidance and personalized career exploration.
 
 ## Currently Learning
 
